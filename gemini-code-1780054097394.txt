@@ -1,0 +1,4 @@
+📂 seu-repositorio/
+├── 📄 index.html           (A apresentação principal do Jaltest)
+└── 📂 modelos/
+    └── 📄 index.html       (A landing page que vai abrir ao clicar no botão)
